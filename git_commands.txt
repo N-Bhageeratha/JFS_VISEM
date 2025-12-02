@@ -1,0 +1,48 @@
+1. git init
+
+// // rmdir file_name (To remove an empty file_name)
+	// rmdir /s /q .git (To remove .git file or to remove folder with content)
+	// dir (To show the existance of the file)
+	// cls (To clear the screen)
+	// mkdir file_name (To create new directory)
+	// attrib +h file_name (To hide the file)
+	// attrib -h file_name (To remove the hidden attribute / unhide the file)
+	// dir /a:h (To display the hidden folder)
+	// rename existing_file_name new_file_name (To rename a file)
+	// type file_name (To view the content in that file)
+	// notepad filename.txt (To create a new text file)
+	// file:type mayuri.txt>Anurag.txt( to forward the context of one file to other)
+	// file: del <filename> (to delete a file)
+	// the list of 
+	
+
+2. git add .
+
+3. git commit -m "message"
+
+4. git remote add origin <remote_url>
+
+Example: 
+
+git remote add origin https://github.com/Thangeda-Shashider/JFS_VI_SEM.git
+
+5. git push origin main(new) or master(old)
+
+6. Check your remote repository
+
+--------------------------------------------------------
+
+// From the second time 
+
+// if you can add any files in local repository or you can change the existing files in local repo
+
+1. git status 
+
+2. git add .
+
+3. git commit -m "message"
+
+4. git push origin main(new) or master(old)
+
+
+// 
